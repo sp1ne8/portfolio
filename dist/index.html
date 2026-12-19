@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1011">
+  <meta name="description" content="sp1ne — frontend development. Websites and interfaces with attention to detail.">
+  <title>sp1ne — concept</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="icon-telegram" viewBox="0 0 24 24"><path d="m21 3-4 18-6-5-4 3 1-7-6-2L21 3Z"/><path d="m8 12 8-5-5 9"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4c0-1-.3-1.8-1-2 3-.4 6-1.5 6-6a5 5 0 0 0-1.4-3.5A5 5 0 0 0 18.5 3S17 2.5 14.8 4a13 13 0 0 0-5.6 0C7 2.5 5.5 3 5.5 3a5 5 0 0 0-.1 3.5A5 5 0 0 0 4 10c0 4.5 3 5.6 6 6-.7.2-1 1-1 2v4"/></symbol>
+    <symbol id="mark-spine" viewBox="0 0 36 36"><path d="m10 4 16 5-6 6L4 10Zm6 10 16 5-6 6-16-5Zm-6 10 16 5-6 6-16-5Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <header class="header">
+    <a class="brand" href="#top" aria-label="sp1ne — home"><span class="brand__inner"><svg class="brand__mark" aria-hidden="true"><use href="#mark-spine"/></svg><span>sp1ne</span></span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav__link" href="#work" data-ru="Проекты">Selected work</a>
+      <a class="nav__link" href="#about" data-ru="Обо мне">About me</a>
+      <a class="nav__link nav__contact" href="#contact" data-ru="Обсудить проект">Let’s talk<svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+      <div class="language" role="group" aria-label="Language">
+        <button type="button" class="language__button" data-language="ru" aria-pressed="false">RU</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" class="language__button" data-language="en" aria-pressed="true">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__photo" aria-hidden="true"><img src="assets/landscape.webp" width="1672" height="941" fetchpriority="high" alt=""></div>
+      <h1 class="hero__title" id="hero-title" data-split><span class="hero__line" data-ru="Собираю сайты.">Ideas into form.</span><span class="hero__line hero__line--accent" data-ru="Воплощаю идеи.">Built for the web.</span></h1>
+      <div class="hero__bottom">
+        <p class="hero__description" data-split data-ru="Frontend и внимание к деталям. Превращаю идеи в живые интерфейсы.">Frontend with attention to detail. Turning ideas into living interfaces.</p>
+        <div class="hero__action">
+          <a class="button" href="#work"><span data-ru="Посмотреть проекты">Explore my work</span><svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          <span class="note" data-ru="Реальные проекты, которые можно открыть">Real projects you can open</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title" data-split data-ru="Мои проекты">Selected work</h2>
+        <p data-split data-ru="Разные проекты и настроения. От макета до работающего сайта.">Different projects and moods. From designs to working websites.</p>
+      </div>
+      <ul class="projects">
+        <li class="project" data-reveal>
+          <a class="project__row" href="demos/future-tech/index.html" target="_blank" rel="noopener noreferrer">
+            <span class="project__number">01</span>
+            <span class="project__name">Future Tech</span>
+            <span class="project__meta" data-ru="Учебный проект / HTML / SCSS / JavaScript">Practice project / HTML / SCSS / JavaScript</span>
+            <span class="project__open"><svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></span>
+          </a>
+          <p class="project__description" data-ru="Многостраничный сайт про технологии: новости, статьи и подкасты. Тёмная тема и редакционная сетка.">A multi-page technology website. News, articles and podcast layouts in a dark, editorial visual language.</p>
+          <img class="project__preview" src="assets/future-tech.jpg" width="1264" height="1700" loading="lazy" decoding="async" alt="">
+        </li>
+        <li class="project project--flip" data-reveal>
+          <a class="project__row" href="demos/area/index.html" target="_blank" rel="noopener noreferrer">
+            <span class="project__number">02</span>
+            <span class="project__name">Area</span>
+            <span class="project__meta" data-ru="Учебный проект / HTML / SCSS / JavaScript">Practice project / HTML / SCSS / JavaScript</span>
+            <span class="project__open"><svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></span>
+          </a>
+          <p class="project__description" data-ru="Лендинг для сервиса аналитики: крупный шрифт, свободная сетка и понятный рассказ о продукте.">An analytics product landing page. Expressive type, open layouts and a clear, step-by-step product story.</p>
+          <img class="project__preview" src="assets/area-preview.jpg" width="1905" height="1760" loading="lazy" decoding="async" alt="">
+        </li>
+        <li class="project" data-reveal>
+          <a class="project__row" href="demos/attention/index.html" target="_blank" rel="noopener noreferrer">
+            <span class="project__number">03</span>
+            <span class="project__name">Attention</span>
+            <span class="project__meta" data-ru="Приложение / Flutter / Android">App / Flutter / Android</span>
+            <span class="project__open"><svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></span>
+          </a>
+          <p class="project__description" data-ru="Сайт приложения для концентрации: скачивание для Android и планировщик в браузере с локальным сохранением.">A focus app website with an Android download and a browser-based planner with local storage.</p>
+          <img class="project__preview" src="assets/attention-site-preview.jpg" width="1375" height="739" loading="lazy" decoding="async" alt="">
+        </li>
+      </ul>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 class="about__title" id="about-title" data-split data-ru="За интерфейсом стоит человек.">A human behind every interface.</h2>
+      <div class="about__body">
+        <p class="about__lead" data-split data-ru="Я — sp1ne. Занимаюсь разработкой, изучаю новые технологии и превращаю идеи в собственные проекты.">I’m sp1ne. I build software, explore new technologies and turn ideas into projects of my own.</p>
+        <p class="about__text" data-reveal data-ru="Начинал с frontend: HTML, CSS, JavaScript и Vue.js. Затем стал изучать backend, чтобы понимать приложения не только со стороны интерфейса.">I started with frontend development: HTML, CSS, JavaScript and Vue.js. Then I began exploring backend development to understand how applications work beyond the interface.</p>
+        <p class="about__text" data-reveal data-ru="Сейчас изучаю Rust и работаю над собственным проектом. Мне нравится пробовать разные подходы и самостоятельно находить решения.">I’m currently learning Rust and working on my own project. I enjoy trying different approaches, exploring new tools and finding solutions independently.</p>
+      </div>
+      <dl class="toolkit">
+        <div class="toolkit__row" data-reveal><dt data-ru="Frontend">Frontend</dt><dd>HTML5 / CSS3 / SCSS / JavaScript / Vue.js</dd></div>
+        <div class="toolkit__row" data-reveal><dt data-ru="Backend">Backend</dt><dd>Node.js / Express.js / REST API / Socket.io</dd></div>
+        <div class="toolkit__row" data-reveal><dt data-ru="Инструменты">Tools</dt><dd>Git / GitHub / Linux / Vite / VS Code</dd></div>
+      </dl>
+    </section>
+
+    <section class="process" aria-labelledby="process-title">
+      <div class="section-heading">
+        <h2 id="process-title" data-split data-ru="Как я работаю">How I work</h2>
+        <p data-split data-ru="Сначала задача и первая версия. Затем проверка и точные детали.">A clear idea and a working draft. A thoughtful review of the details.</p>
+      </div>
+      <ol class="steps">
+        <li class="step" data-reveal><span class="step__number">01</span><h3 class="step__title" data-ru="Понять задачу">Understand the idea</h3><p class="step__text" data-ru="Разберём вашу идею: кто придёт на сайт, зачем и что на нём должно быть.">We’ll talk through your idea, find the audience and purpose, and decide what the site should do.</p></li>
+        <li class="step" data-reveal><span class="step__number">02</span><h3 class="step__title" data-ru="Собрать основу">Build the foundation</h3><p class="step__text" data-ru="Наметим структуру и стиль. Соберу первую версию, а затем обсудим её вместе.">We’ll shape the look and layout. I’ll build a first version, then we’ll review it together.</p></li>
+        <li class="step" data-reveal><span class="step__number">03</span><h3 class="step__title" data-ru="Довести детали">Refine the details</h3><p class="step__text" data-ru="Проверим сайт на телефоне и на большом экране, затем доведём оставшиеся детали.">We’ll check the mobile layout, review it on a larger screen and refine the final details.</p></li>
+      </ol>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-split data-ru="Обсудим идею. И соберём сайт.">Let’s talk ideas. And build a site.</h2>
+      <div class="contact__body">
+        <p data-split data-ru="Расскажите, что хотите сделать. Можно начать с пары предложений или ссылки на сайт, который вам нравится.">Tell me what you have in mind. A few sentences or a link to a website you like is a good place to start.</p>
+        <a class="button" href="https://t.me/sp1ne8" target="_blank" rel="noopener noreferrer"><span data-ru="Обсудить в Telegram">Let’s talk on Telegram</span><svg class="icon" aria-hidden="true"><use href="#icon-telegram"/></svg></a>
+        <a class="contact__email" href="mailto:aleksejdrachuk10@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg><span>aleksejdrachuk10@gmail.com</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> sp1ne</span>
+    <div class="socials">
+      <a href="https://t.me/sp1ne8" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"/></svg></a>
+      <a href="https://github.com/sp1ne8" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg></a>
+      <a href="mailto:aleksejdrachuk10@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

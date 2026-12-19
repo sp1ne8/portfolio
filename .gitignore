@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.openai/local/
+*.tar.gz
+qa/
+ACCEPTANCE.md
+ASSETS.md
+BRIEF.md
